@@ -1,36 +1,36 @@
 {
  "https://code.claude.com/docs/en/github-actions": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [],
-  "sha256": "546bd5a27c6b6b2ff7e1b0155396b2bab5e5c0d77f5b165cfaf8e1f52c3974da"
+  "sha256": "114a6deb455cf745b37c29eb1a45568aabed0d48615f0fcd4019a3781fd756bc"
  },
  "https://docs.ollama.com/context-length": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [],
-  "sha256": "de052744a34b67dc888ce7b72ba9a327e78a309891bc937b7e4fcc81143a719e"
+  "sha256": "8b25796ef732afcb25e67cb58872ca40b26020ce9a8774cb5aec438f37289337"
  },
  "https://docs.ollama.com/integrations/opencode": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [],
-  "sha256": "bd08c711be2eaf6f835591b44a91279dfebf095fdabd617205566bf0ba398fe3"
+  "sha256": "ff766241badfcd16ea30f87dcce3223f81e0c62d4b4071ab77623fc6a47609ce"
  },
  "https://docs.ollama.com/macos": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [],
-  "sha256": "6dabef28fb568326ba55b2054ca2874f6be004f5b223ac7adc8e479405a8f5cc"
+  "sha256": "43f035f67b352b18f400fd48f676befdebd3d2628194962fdfd07686849598ac"
  },
  "https://docs.ollama.com/windows": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [],
-  "sha256": "e03b4259812d9f6b7919c031ea1843e738b15c8fa9f54a4be147c4987a09ab4e"
+  "sha256": "d2f7269aacfb749415fd2a378489681d13b0ae456ddf4da5608d1f49aadcea29"
  },
  "https://jams.med.or.jp/guideline/": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "2011年2月",
@@ -78,22 +78,22 @@
   "sha256": "4e3306f7c823ce79e6c7bc0e1203dc5c270a7910600af9c2f8f649add4f518fd"
  },
  "https://learn.chatgpt.com/docs/build-skills": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [],
-  "sha256": "43bf6d99a16f5a61a55ac751e5d4479fda2bb429c44ed60c7a6c5bce7406362f"
+  "sha256": "9dcc3b64904294b6e48e90881888d2db9183c48d18f524d5f3b5776454e09cad"
  },
  "https://opencode.ai/docs/skills": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [],
-  "sha256": "dab5a19093c0483ceac1aced796a7a80a66933f181c132bd88696e447b0dbc03"
+  "sha256": "b0befd39d2b4e02d59376d515efee4d78fd79b13488f62c7641003d3ef6c5ba5"
  },
  "https://prisma-statement.org/in-development": {
   "last_error": "2026-10-17: HTTP Error 404: Not Found"
  },
  "https://www.consort-spirit.org/translations": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "CONSORT 2025",
@@ -117,23 +117,33 @@
   "sha256": "afcec4d5c8b82ad5c9170c8984ad4d306b9b1dabb228b35056fcbac6abe5a69c"
  },
  "https://www.equator-network.org/": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [],
-  "sha256": "cdb9496d27cd5ceeec1f6e5d6fc5a4cdb4a84fbb275ba0582d35c12e5ed86b8b"
+  "sha256": "ffd97a6967e54a756f59b26cfaacf3f3dd5c43de2b43a06d860e3589a09fdabd"
  },
  "https://www.equator-network.org/reporting-guidelines/care/": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
+   "PDF:CARE-checklist-Chinese-2013.pdf",
+   "PDF:CARE-checklist-Croatian-2013.pdf",
+   "PDF:CARE-checklist-Dutch-2013.pdf",
    "PDF:CARE-checklist-English-2013.pdf",
+   "PDF:CARE-checklist-French-2013.pdf",
+   "PDF:CARE-checklist-German-2013.pdf",
+   "PDF:CARE-checklist-Japanese-2013.pdf",
+   "PDF:CARE-checklist-Korean-2013.pdf",
+   "PDF:CARE-checklist-Portuguese-2013.pdf",
+   "PDF:CARE-checklist-Russian-2019.pdf",
+   "PDF:CARE-checklist-Spanish-2013.pdf",
    "PDF:CAREFlowDiagram-updated-2019.pdf",
    "PDF:e1000147.pdf"
   ],
-  "sha256": "6e1f67eb29dd617c8d763be09ba2a2e19608809fac791a82002ab540a8361139"
+  "sha256": "87b62ff00905cfe470be7f8e96739732e65f8d99b0ed9e84a4adbd83c5d2f614"
  },
  "https://www.icmje.org/": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "December, 2017",
@@ -153,13 +163,13 @@
   "sha256": "1258d4cee8b98ca4f8447f44cf2571b215e0a947eedaa0c64efe9386345669d9"
  },
  "https://www.jpeds.or.jp/uploads/files/contribution2025_4.pdf": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [],
   "sha256": "102d9fa3a38d4e50f964b8495217dfb52503d946d2421fab92c48181bd762a1e"
  },
  "https://www.jsgs.or.jp/journalindex/jjgs/ifa/": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "2020年1月1日",
@@ -172,7 +182,7 @@
   "sha256": "26e30f0c5a27b2d416e19d51b65a7ca3bac00579e50f74065746e920441c544e"
  },
  "https://www.mext.go.jp/a_menu/jinzai/fusei/1352820.htm": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "2015年3月",
@@ -189,7 +199,7 @@
   "sha256": "a7d5751adbbddb719518e6a318f14861a34982cd69008f08579890ca830c51db"
  },
  "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000163417.html": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "2024年5月31日",
@@ -285,7 +295,7 @@
   "sha256": "4e68b7f702845b018c5dfc1d394d282e401600d178ceb1dac20e6e659c968118"
  },
  "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hokabunya/kenkyujigyou/i-kenkyu/index.html": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "PDF:0000159892.pdf",
@@ -379,6 +389,8 @@
    "PDF:001743403.pdf",
    "PDF:001743404.pdf",
    "PDF:001743409.pdf",
+   "PDF:001774159.pdf",
+   "PDF:001774160.pdf",
    "PDF:150812_betuhyou1-2.pdf",
    "PDF:150812_betuhyou1_betu.pdf",
    "PDF:150812_rinrisisin.pdf",
@@ -424,6 +436,7 @@
    "令和６年４月１日",
    "令和６年９月２日",
    "令和７年５月30日",
+   "令和８年11月30日",
    "令和８年８月27日",
    "平成15年５月30日",
    "平成16 年２月19 日",
@@ -450,10 +463,10 @@
    "平成３１年２月",
    "平成３１年４月１日"
   ],
-  "sha256": "f72d1d797f882a486d232205f274a250492e89947fd68c0477f4ffe86bf4a73c"
+  "sha256": "6f8c564d3e598cc5ef208b748f1d3ab2c53122b1113633b7568948a93782168c"
  },
  "https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "2023年1月",
@@ -480,29 +493,31 @@
   "sha256": "20a1a9860f88d82290e12ada67d621bb61f28580005f821e639c6b1036a2bfe0"
  },
  "https://www.ppc.go.jp/news/press/": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "令和8年10月21日",
    "令和8年10月28日",
    "令和8年10月9日",
+   "令和8年11月18日",
    "令和７年11月25日",
    "令和８年10月28日",
-   "令和８年10月７日"
+   "令和８年10月７日",
+   "令和８年11月18日"
   ],
-  "sha256": "3f3fa19f3b8897ec7bc35f62d6f10b3bf23dd68550a2485db5052571f26861bf"
+  "sha256": "37f202bc58df1216a3a9fd93b27aad0ac8dabf40874d3417616ca5213e327937"
  },
  "https://www.prisma-statement.org/": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "PDF:PRISMA_2020_expanded_checklist-yc78.pdf",
    "PRISMA 2020"
   ],
-  "sha256": "1bc1de4fd1f0378f6bf2c22fc7a692ec81f7351467fe74902acb356473b211b9"
+  "sha256": "3d2f5d3edfa3ceb01701e69e2b33ad10a98b87c0acfd175fb37b4408695245a3"
  },
  "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "1.1版",
@@ -576,13 +591,13 @@
   "sha256": "38ed19cb1f9c3f6f6fca58ad0a6fcfafb70cbe8395c8c969df873fc3648515c8"
  },
  "https://www.strobe-statement.org/": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [],
   "sha256": "74d23ecdddf6a89c5b6fb783f8c81f7f4e360f3fbde02217749e0e6b361820e7"
  },
  "https://www8.cao.go.jp/iryou/": {
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "last_error": "",
   "markers": [
    "PDF:1-cloud.pdf",
